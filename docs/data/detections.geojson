@@ -6,6 +6,122 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          82.95512,
+          28.96764
+        ]
+      },
+      "properties": {
+        "detection_id": "3e08f732837fb68c240060df6ce0385b362df972",
+        "event_id": "NFW-20261128-054",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-11-28T20:33:00+00:00",
+        "observed_npt": "2026-11-29T02:18:00+05:45",
+        "confidence": "nominal",
+        "frp": 1.47,
+        "daynight": "N",
+        "bright_ti4": 307.33,
+        "bright_ti5": 268.93,
+        "province": "Karnali",
+        "district": "Dolpa",
+        "local_name": "Kaike",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-11-28T23:58:11+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.46793,
+          28.99859
+        ]
+      },
+      "properties": {
+        "detection_id": "261bd2db4db954ab034e15fab5e92600918c5e21",
+        "event_id": "NFW-20261128-055",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-11-28T20:33:00+00:00",
+        "observed_npt": "2026-11-29T02:18:00+05:45",
+        "confidence": "nominal",
+        "frp": 1.37,
+        "daynight": "N",
+        "bright_ti4": 304.78,
+        "bright_ti5": 278.96,
+        "province": "Karnali",
+        "district": "Dailekh",
+        "local_name": "Aathabis",
+        "local_type": "Nagarpalika",
+        "inserted_utc": "2026-11-28T23:58:11+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.91785,
+          29.73746
+        ]
+      },
+      "properties": {
+        "detection_id": "cbd7e5d891cf8c03d3c2a5238968d2dfe3c81ea3",
+        "event_id": "NFW-20261128-053",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-11-28T20:31:00+00:00",
+        "observed_npt": "2026-11-29T02:16:00+05:45",
+        "confidence": "nominal",
+        "frp": 2.17,
+        "daynight": "N",
+        "bright_ti4": 312.11,
+        "bright_ti5": 275.51,
+        "province": "Karnali",
+        "district": "Humla",
+        "local_name": "Sarkegad",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-11-28T23:58:11+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.92119,
+          29.73706
+        ]
+      },
+      "properties": {
+        "detection_id": "27576504b06113a4822fff420d816d1d51f6fe76",
+        "event_id": "NFW-20261128-053",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-11-28T19:49:00+00:00",
+        "observed_npt": "2026-11-29T01:34:00+05:45",
+        "confidence": "nominal",
+        "frp": 1.78,
+        "daynight": "N",
+        "bright_ti4": 301.18,
+        "bright_ti5": 270.77,
+        "province": "Karnali",
+        "district": "Humla",
+        "local_name": "Sarkegad",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-11-28T23:58:11+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           84.81152,
           27.09504
         ]
