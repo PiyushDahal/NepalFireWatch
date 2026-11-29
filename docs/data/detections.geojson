@@ -6,6 +6,122 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          84.81485,
+          27.72452
+        ]
+      },
+      "properties": {
+        "detection_id": "7390db393c8185d9f9e4fff2389532d88bc0f6d8",
+        "event_id": "NFW-20261129-042",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-11-29T20:14:00+00:00",
+        "observed_npt": "2026-11-30T01:59:00+05:45",
+        "confidence": "nominal",
+        "frp": 0.76,
+        "daynight": "N",
+        "bright_ti4": 297.82,
+        "bright_ti5": 285.61,
+        "province": "Bagmati",
+        "district": "Dhading",
+        "local_name": "Benighat Rorang",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-11-29T22:52:38+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.81709,
+          27.72525
+        ]
+      },
+      "properties": {
+        "detection_id": "603df65518fa1f5988e0b58c937f488d03fc2c47",
+        "event_id": "NFW-20261129-042",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-11-29T20:14:00+00:00",
+        "observed_npt": "2026-11-30T01:59:00+05:45",
+        "confidence": "nominal",
+        "frp": 0.83,
+        "daynight": "N",
+        "bright_ti4": 301.33,
+        "bright_ti5": 286.02,
+        "province": "Bagmati",
+        "district": "Dhading",
+        "local_name": "Benighat Rorang",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-11-29T22:52:38+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.23837,
+          28.60292
+        ]
+      },
+      "properties": {
+        "detection_id": "4890c812b60a167321504ad1a854098bfd729501",
+        "event_id": "NFW-20261129-043",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-11-29T20:14:00+00:00",
+        "observed_npt": "2026-11-30T01:59:00+05:45",
+        "confidence": "nominal",
+        "frp": 2.64,
+        "daynight": "N",
+        "bright_ti4": 321.2,
+        "bright_ti5": 278.11,
+        "province": "Gandaki",
+        "district": "Manang",
+        "local_name": "Narphu",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-11-29T22:52:38+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.92057,
+          29.73724
+        ]
+      },
+      "properties": {
+        "detection_id": "d4b42abf3440a46cf288d7ba244af2301c10e7dd",
+        "event_id": "NFW-20261129-044",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-11-29T20:14:00+00:00",
+        "observed_npt": "2026-11-30T01:59:00+05:45",
+        "confidence": "nominal",
+        "frp": 0.77,
+        "daynight": "N",
+        "bright_ti4": 302.02,
+        "bright_ti5": 274.18,
+        "province": "Karnali",
+        "district": "Humla",
+        "local_name": "Sarkegad",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-11-29T22:52:38+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           84.90237,
           27.11347
         ]
