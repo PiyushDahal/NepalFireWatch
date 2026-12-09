@@ -6,6 +6,789 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          80.40412,
+          29.74304
+        ]
+      },
+      "properties": {
+        "detection_id": "49f7f44e42792c7135ca8640423d1beae35967c5",
+        "event_id": "NFW-20261209-021",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-09T20:25:00+00:00",
+        "observed_npt": "2026-12-10T02:10:00+05:45",
+        "confidence": "nominal",
+        "frp": 0.46,
+        "daynight": "N",
+        "bright_ti4": 296.19,
+        "bright_ti5": 280.0,
+        "province": "Sudur Pashchim",
+        "district": "Darchula",
+        "local_name": "Malikaarjun",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-09T22:22:48+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.84354,
+          27.06634
+        ]
+      },
+      "properties": {
+        "detection_id": "821667c3fc69c12bccab63ebab4b644e1f454352",
+        "event_id": "NFW-20261209-013",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-09T08:02:00+00:00",
+        "observed_npt": "2026-12-09T13:47:00+05:45",
+        "confidence": "nominal",
+        "frp": 2.7,
+        "daynight": "D",
+        "bright_ti4": 325.41,
+        "bright_ti5": 292.81,
+        "province": "Madhesh",
+        "district": "Parsa",
+        "local_name": "Bahudaramai",
+        "local_type": "Nagarpalika",
+        "inserted_utc": "2026-12-09T22:22:48+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.42959,
+          27.08442
+        ]
+      },
+      "properties": {
+        "detection_id": "07e6701f8a2d0b68927f1bc11d40d9ff7a8697c1",
+        "event_id": "NFW-20261209-014",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-09T08:02:00+00:00",
+        "observed_npt": "2026-12-09T13:47:00+05:45",
+        "confidence": "nominal",
+        "frp": 4.64,
+        "daynight": "D",
+        "bright_ti4": 351.57,
+        "bright_ti5": 292.23,
+        "province": "Madhesh",
+        "district": "Rautahat",
+        "local_name": "Brindaban",
+        "local_type": "Nagarpalika",
+        "inserted_utc": "2026-12-09T22:22:48+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.81123,
+          27.12121
+        ]
+      },
+      "properties": {
+        "detection_id": "b610d98e985b17e7a012666c2f6373e31e3f15cb",
+        "event_id": "NFW-20261209-011",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-09T08:02:00+00:00",
+        "observed_npt": "2026-12-09T13:47:00+05:45",
+        "confidence": "nominal",
+        "frp": 6.52,
+        "daynight": "D",
+        "bright_ti4": 327.17,
+        "bright_ti5": 292.89,
+        "province": "Madhesh",
+        "district": "Parsa",
+        "local_name": "SakhuwaPrasauni",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-09T22:22:48+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.81879,
+          27.12266
+        ]
+      },
+      "properties": {
+        "detection_id": "f5f36f29898abb931b12873daad1e223763c0a8e",
+        "event_id": "NFW-20261209-011",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-09T08:02:00+00:00",
+        "observed_npt": "2026-12-09T13:47:00+05:45",
+        "confidence": "nominal",
+        "frp": 2.92,
+        "daynight": "D",
+        "bright_ti4": 326.63,
+        "bright_ti5": 292.76,
+        "province": "Madhesh",
+        "district": "Parsa",
+        "local_name": "SakhuwaPrasauni",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-09T22:22:48+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.8739,
+          27.15138
+        ]
+      },
+      "properties": {
+        "detection_id": "eb3a4a7d3edda231c6ad3a5d6f2401e5d9230935",
+        "event_id": "NFW-20261209-015",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-09T08:02:00+00:00",
+        "observed_npt": "2026-12-09T13:47:00+05:45",
+        "confidence": "nominal",
+        "frp": 5.39,
+        "daynight": "D",
+        "bright_ti4": 328.62,
+        "bright_ti5": 292.72,
+        "province": "Madhesh",
+        "district": "Parsa",
+        "local_name": "Parsagadhi",
+        "local_type": "Nagarpalika",
+        "inserted_utc": "2026-12-09T22:22:48+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.8053,
+          27.16952
+        ]
+      },
+      "properties": {
+        "detection_id": "76d85c6e984bd423c6640b3e096a714fcd70842c",
+        "event_id": "NFW-20261209-016",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-09T08:02:00+00:00",
+        "observed_npt": "2026-12-09T13:47:00+05:45",
+        "confidence": "nominal",
+        "frp": 5.91,
+        "daynight": "D",
+        "bright_ti4": 333.45,
+        "bright_ti5": 293.07,
+        "province": "Madhesh",
+        "district": "Parsa",
+        "local_name": "Paterwasugauli",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-09T22:22:48+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.8596,
+          27.16968
+        ]
+      },
+      "properties": {
+        "detection_id": "8f15218c57a2bccdcf0f06e2f4af887c61b79394",
+        "event_id": "NFW-20261209-015",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-09T08:02:00+00:00",
+        "observed_npt": "2026-12-09T13:47:00+05:45",
+        "confidence": "nominal",
+        "frp": 7.55,
+        "daynight": "D",
+        "bright_ti4": 328.61,
+        "bright_ti5": 292.51,
+        "province": "Madhesh",
+        "district": "Parsa",
+        "local_name": "Parsagadhi",
+        "local_type": "Nagarpalika",
+        "inserted_utc": "2026-12-09T22:22:48+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.90034,
+          28.36073
+        ]
+      },
+      "properties": {
+        "detection_id": "2ad3a6cbb38ac69d43c15f8da92c60717557d08a",
+        "event_id": "NFW-20261209-017",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-09T08:02:00+00:00",
+        "observed_npt": "2026-12-09T13:47:00+05:45",
+        "confidence": "nominal",
+        "frp": 20.55,
+        "daynight": "D",
+        "bright_ti4": 343.66,
+        "bright_ti5": 294.06,
+        "province": "Gandaki",
+        "district": "Gorkha",
+        "local_name": "Chum Nubri",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-09T22:22:48+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.29724,
+          28.89174
+        ]
+      },
+      "properties": {
+        "detection_id": "994d2022f6ae5b6cc0981c8103541350372ab767",
+        "event_id": "NFW-20261209-018",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-09T08:02:00+00:00",
+        "observed_npt": "2026-12-09T13:47:00+05:45",
+        "confidence": "nominal",
+        "frp": 5.23,
+        "daynight": "D",
+        "bright_ti4": 343.37,
+        "bright_ti5": 292.4,
+        "province": "Karnali",
+        "district": "Surkhet",
+        "local_name": "Chaukune",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-09T22:22:48+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.29711,
+          28.89299
+        ]
+      },
+      "properties": {
+        "detection_id": "d04a9d3ec452f9db3c1b8f919e2fd469e8fe6c79",
+        "event_id": "NFW-20261209-018",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-09T08:02:00+00:00",
+        "observed_npt": "2026-12-09T13:47:00+05:45",
+        "confidence": "nominal",
+        "frp": 5.0,
+        "daynight": "D",
+        "bright_ti4": 327.32,
+        "bright_ti5": 291.75,
+        "province": "Karnali",
+        "district": "Surkhet",
+        "local_name": "Chaukune",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-09T22:22:48+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.19449,
+          29.1959
+        ]
+      },
+      "properties": {
+        "detection_id": "e31e1c0cdda7ffd557d5b0caffc67fbdc03d6852",
+        "event_id": "NFW-20261209-019",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-09T08:02:00+00:00",
+        "observed_npt": "2026-12-09T13:47:00+05:45",
+        "confidence": "nominal",
+        "frp": 7.88,
+        "daynight": "D",
+        "bright_ti4": 328.08,
+        "bright_ti5": 290.07,
+        "province": "Karnali",
+        "district": "Jumla",
+        "local_name": "Tatopani",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-09T22:22:48+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.37092,
+          29.6051
+        ]
+      },
+      "properties": {
+        "detection_id": "c0bcf3d3424715ac128dd0cce255422907e32614",
+        "event_id": "NFW-20261209-020",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-09T08:02:00+00:00",
+        "observed_npt": "2026-12-09T13:47:00+05:45",
+        "confidence": "nominal",
+        "frp": 1.61,
+        "daynight": "D",
+        "bright_ti4": 333.57,
+        "bright_ti5": 293.51,
+        "province": "Karnali",
+        "district": "Mugu",
+        "local_name": "Mugum Karmarong",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-09T22:22:48+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.51562,
+          26.4406
+        ]
+      },
+      "properties": {
+        "detection_id": "10131af4cd9bca9e207c398b632fac0a6e49f3a5",
+        "event_id": "NFW-20261209-001",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-09T07:18:00+00:00",
+        "observed_npt": "2026-12-09T13:03:00+05:45",
+        "confidence": "nominal",
+        "frp": 2.03,
+        "daynight": "D",
+        "bright_ti4": 331.84,
+        "bright_ti5": 296.23,
+        "province": "Koshi",
+        "district": "Morang",
+        "local_name": "Rangeli",
+        "local_type": "Nagarpalika",
+        "inserted_utc": "2026-12-09T22:22:48+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.45327,
+          26.44074
+        ]
+      },
+      "properties": {
+        "detection_id": "bfa9365bb74785fd3c21f45b7799fac7de0116a2",
+        "event_id": "NFW-20261209-002",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-09T07:18:00+00:00",
+        "observed_npt": "2026-12-09T13:03:00+05:45",
+        "confidence": "nominal",
+        "frp": 2.66,
+        "daynight": "D",
+        "bright_ti4": 332.55,
+        "bright_ti5": 294.14,
+        "province": "Koshi",
+        "district": "Morang",
+        "local_name": "Dhanpalthan",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-09T22:22:48+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.42567,
+          26.45359
+        ]
+      },
+      "properties": {
+        "detection_id": "4a7b8e02a9bf7fd0fe4ab54299bf524cf49da089",
+        "event_id": "NFW-20261209-003",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-09T07:18:00+00:00",
+        "observed_npt": "2026-12-09T13:03:00+05:45",
+        "confidence": "nominal",
+        "frp": 2.69,
+        "daynight": "D",
+        "bright_ti4": 331.65,
+        "bright_ti5": 295.3,
+        "province": "Koshi",
+        "district": "Morang",
+        "local_name": "Dhanpalthan",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-09T22:22:48+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.55943,
+          26.53251
+        ]
+      },
+      "properties": {
+        "detection_id": "8e76e87f5d1285719de573e9a247ff173e5fc357",
+        "event_id": "NFW-20261209-004",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-09T07:18:00+00:00",
+        "observed_npt": "2026-12-09T13:03:00+05:45",
+        "confidence": "nominal",
+        "frp": 1.83,
+        "daynight": "D",
+        "bright_ti4": 325.98,
+        "bright_ti5": 294.82,
+        "province": "Koshi",
+        "district": "Morang",
+        "local_name": "Sunwarshi",
+        "local_type": "Nagarpalika",
+        "inserted_utc": "2026-12-09T22:22:48+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.40939,
+          26.5355
+        ]
+      },
+      "properties": {
+        "detection_id": "705b5da88bd25bb2efb617d383b3932b57c4013a",
+        "event_id": "NFW-20261209-005",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-09T07:18:00+00:00",
+        "observed_npt": "2026-12-09T13:03:00+05:45",
+        "confidence": "nominal",
+        "frp": 1.59,
+        "daynight": "D",
+        "bright_ti4": 327.95,
+        "bright_ti5": 293.89,
+        "province": "Koshi",
+        "district": "Morang",
+        "local_name": "Rangeli",
+        "local_type": "Nagarpalika",
+        "inserted_utc": "2026-12-09T22:22:48+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.92205,
+          26.58157
+        ]
+      },
+      "properties": {
+        "detection_id": "5e198a9d447aaecd3874731e51f81d18b3f83c73",
+        "event_id": "NFW-20261209-006",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-09T07:18:00+00:00",
+        "observed_npt": "2026-12-09T13:03:00+05:45",
+        "confidence": "nominal",
+        "frp": 3.42,
+        "daynight": "D",
+        "bright_ti4": 336.18,
+        "bright_ti5": 293.91,
+        "province": "Koshi",
+        "district": "Jhapa",
+        "local_name": "Barhadashi",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-09T22:22:48+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.05426,
+          26.60658
+        ]
+      },
+      "properties": {
+        "detection_id": "d02b9a3bf253e98b629dfa4ec7046c597055a61c",
+        "event_id": "NFW-20261209-007",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-09T07:18:00+00:00",
+        "observed_npt": "2026-12-09T13:03:00+05:45",
+        "confidence": "nominal",
+        "frp": 6.12,
+        "daynight": "D",
+        "bright_ti4": 339.33,
+        "bright_ti5": 294.9,
+        "province": "Koshi",
+        "district": "Sunsari",
+        "local_name": "Koshi",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-09T22:22:48+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.98158,
+          26.6682
+        ]
+      },
+      "properties": {
+        "detection_id": "2f844f92632c224e38128578371d8a94eb3378c3",
+        "event_id": "NFW-20261209-008",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-09T07:18:00+00:00",
+        "observed_npt": "2026-12-09T13:03:00+05:45",
+        "confidence": "nominal",
+        "frp": 2.63,
+        "daynight": "D",
+        "bright_ti4": 329.08,
+        "bright_ti5": 292.92,
+        "province": "Madhesh",
+        "district": "Saptari",
+        "local_name": "Koshi Tappu Wildlife Reserve",
+        "local_type": "Wildlife Reserve",
+        "inserted_utc": "2026-12-09T22:22:48+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.07981,
+          26.87244
+        ]
+      },
+      "properties": {
+        "detection_id": "307416d24764563ac3c945986aff7e37e93c9584",
+        "event_id": "NFW-20261209-009",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-09T07:18:00+00:00",
+        "observed_npt": "2026-12-09T13:03:00+05:45",
+        "confidence": "nominal",
+        "frp": 8.62,
+        "daynight": "D",
+        "bright_ti4": 340.61,
+        "bright_ti5": 294.88,
+        "province": "Madhesh",
+        "district": "Bara",
+        "local_name": "Pacharauta",
+        "local_type": "Nagarpalika",
+        "inserted_utc": "2026-12-09T22:22:48+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.91685,
+          27.04988
+        ]
+      },
+      "properties": {
+        "detection_id": "bf6034b7cc2668964c695fda3025c1a551821051",
+        "event_id": "NFW-20261209-010",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-09T07:18:00+00:00",
+        "observed_npt": "2026-12-09T13:03:00+05:45",
+        "confidence": "nominal",
+        "frp": 2.23,
+        "daynight": "D",
+        "bright_ti4": 325.0,
+        "bright_ti5": 292.79,
+        "province": "Madhesh",
+        "district": "Bara",
+        "local_name": "Parwanipur",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-09T22:22:48+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.81639,
+          27.10453
+        ]
+      },
+      "properties": {
+        "detection_id": "50b472a973caa7d305e02bae726b4c0871b49ae3",
+        "event_id": "NFW-20261209-011",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-09T07:18:00+00:00",
+        "observed_npt": "2026-12-09T13:03:00+05:45",
+        "confidence": "nominal",
+        "frp": 2.01,
+        "daynight": "D",
+        "bright_ti4": 327.76,
+        "bright_ti5": 293.75,
+        "province": "Madhesh",
+        "district": "Parsa",
+        "local_name": "SakhuwaPrasauni",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-09T22:22:48+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.81593,
+          27.11741
+        ]
+      },
+      "properties": {
+        "detection_id": "535c1449f10aebb4fd9fd3037343abc239a10a5d",
+        "event_id": "NFW-20261209-011",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-09T07:18:00+00:00",
+        "observed_npt": "2026-12-09T13:03:00+05:45",
+        "confidence": "nominal",
+        "frp": 3.03,
+        "daynight": "D",
+        "bright_ti4": 326.28,
+        "bright_ti5": 293.85,
+        "province": "Madhesh",
+        "district": "Parsa",
+        "local_name": "SakhuwaPrasauni",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-09T22:22:48+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.80842,
+          27.12758
+        ]
+      },
+      "properties": {
+        "detection_id": "719e365e2414229f45df89ce73c209f0f8c09f29",
+        "event_id": "NFW-20261209-011",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-09T07:18:00+00:00",
+        "observed_npt": "2026-12-09T13:03:00+05:45",
+        "confidence": "nominal",
+        "frp": 14.08,
+        "daynight": "D",
+        "bright_ti4": 331.86,
+        "bright_ti5": 296.93,
+        "province": "Madhesh",
+        "district": "Parsa",
+        "local_name": "SakhuwaPrasauni",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-09T22:22:48+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.79506,
+          27.14053
+        ]
+      },
+      "properties": {
+        "detection_id": "5588ac6dca04865be1face9b2c9aca3951377f80",
+        "event_id": "NFW-20261209-012",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-09T07:18:00+00:00",
+        "observed_npt": "2026-12-09T13:03:00+05:45",
+        "confidence": "nominal",
+        "frp": 4.17,
+        "daynight": "D",
+        "bright_ti4": 333.05,
+        "bright_ti5": 293.98,
+        "province": "Madhesh",
+        "district": "Parsa",
+        "local_name": "SakhuwaPrasauni",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-09T22:22:48+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           84.84507,
           27.18014
         ]
