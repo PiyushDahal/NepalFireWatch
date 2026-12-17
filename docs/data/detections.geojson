@@ -6,6 +6,64 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          88.09781,
+          26.53448
+        ]
+      },
+      "properties": {
+        "detection_id": "7f36c85e682231acbd4a7ea9995fc885ca118877",
+        "event_id": "NFW-20261217-012",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-17T20:33:00+00:00",
+        "observed_npt": "2026-12-18T02:18:00+05:45",
+        "confidence": "nominal",
+        "frp": 0.82,
+        "daynight": "N",
+        "bright_ti4": 308.99,
+        "bright_ti5": 281.8,
+        "province": "Koshi",
+        "district": "Jhapa",
+        "local_name": "Bhadrapur",
+        "local_type": "Nagarpalika",
+        "inserted_utc": "2026-12-17T23:51:44+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.09922,
+          26.53362
+        ]
+      },
+      "properties": {
+        "detection_id": "bb803b5a75c51e7a3b384ba3d7dea3f5598ce044",
+        "event_id": "NFW-20261217-012",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-17T19:36:00+00:00",
+        "observed_npt": "2026-12-18T01:21:00+05:45",
+        "confidence": "nominal",
+        "frp": 1.74,
+        "daynight": "N",
+        "bright_ti4": 313.14,
+        "bright_ti5": 283.22,
+        "province": "Koshi",
+        "district": "Jhapa",
+        "local_name": "Bhadrapur",
+        "local_type": "Nagarpalika",
+        "inserted_utc": "2026-12-17T23:51:44+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           87.20759,
           26.52266
         ]
