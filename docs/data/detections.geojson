@@ -6,6 +6,93 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          87.55302,
+          26.67457
+        ]
+      },
+      "properties": {
+        "detection_id": "b8eaefb3590032923099da8f3f31c7270577c451",
+        "event_id": "NFW-20261219-010",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-19T19:55:00+00:00",
+        "observed_npt": "2026-12-20T01:40:00+05:45",
+        "confidence": "nominal",
+        "frp": 0.59,
+        "daynight": "N",
+        "bright_ti4": 301.44,
+        "bright_ti5": 283.35,
+        "province": "Koshi",
+        "district": "Morang",
+        "local_name": "Letang",
+        "local_type": "Nagarpalika",
+        "inserted_utc": "2026-12-19T23:28:01+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.83668,
+          26.87424
+        ]
+      },
+      "properties": {
+        "detection_id": "dd8eb5895755b93645a8a5847bc6314f8a8f2e4d",
+        "event_id": "NFW-20261219-011",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-19T19:55:00+00:00",
+        "observed_npt": "2026-12-20T01:40:00+05:45",
+        "confidence": "nominal",
+        "frp": 0.45,
+        "daynight": "N",
+        "bright_ti4": 295.53,
+        "bright_ti5": 282.21,
+        "province": "Madhesh",
+        "district": "Mahottari",
+        "local_name": "Bhangaha",
+        "local_type": "Nagarpalika",
+        "inserted_utc": "2026-12-19T23:28:01+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.65351,
+          27.05047
+        ]
+      },
+      "properties": {
+        "detection_id": "295c95bdf9fefda07512934caca203351f53c2c8",
+        "event_id": "NFW-20261219-012",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-19T19:55:00+00:00",
+        "observed_npt": "2026-12-20T01:40:00+05:45",
+        "confidence": "nominal",
+        "frp": 0.7,
+        "daynight": "N",
+        "bright_ti4": 297.53,
+        "bright_ti5": 282.82,
+        "province": "Madhesh",
+        "district": "Sarlahi",
+        "local_name": "Lalbandi",
+        "local_type": "Nagarpalika",
+        "inserted_utc": "2026-12-19T23:28:01+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           83.65134,
           28.01175
         ]
