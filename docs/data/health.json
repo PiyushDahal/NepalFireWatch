@@ -1,11 +1,11 @@
 {
-  "last_run_utc": "2026-12-21T01:59:54+00:00",
+  "last_run_utc": "2026-12-21T18:54:14+00:00",
   "status": "success",
   "mode": "live",
-  "firms_records_fetched": 0,
-  "new_detections": 0,
-  "new_events": 0,
-  "database_detections": 1289,
-  "database_events": 876,
-  "database_open_events": 10
+  "firms_records_fetched": 52,
+  "new_detections": 19,
+  "new_events": 7,
+  "database_detections": 1308,
+  "database_events": 883,
+  "database_open_events": 7
 }

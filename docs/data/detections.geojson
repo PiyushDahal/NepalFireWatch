@@ -6,6 +6,557 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          87.92584,
+          26.48966
+        ]
+      },
+      "properties": {
+        "detection_id": "79a837db9c0feeb2f6bf0d8354325c24b5d04a13",
+        "event_id": "NFW-20261221-007",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-21T07:37:00+00:00",
+        "observed_npt": "2026-12-21T13:22:00+05:45",
+        "confidence": "nominal",
+        "frp": 4.1,
+        "daynight": "D",
+        "bright_ti4": 326.57,
+        "bright_ti5": 294.7,
+        "province": "Koshi",
+        "district": "Jhapa",
+        "local_name": "Barhadashi",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-21T18:52:32+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.99511,
+          26.66449
+        ]
+      },
+      "properties": {
+        "detection_id": "a251b278aee61e3ad0f2414a2374a2d44a6af6e1",
+        "event_id": "NFW-20261221-001",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-21T07:37:00+00:00",
+        "observed_npt": "2026-12-21T13:22:00+05:45",
+        "confidence": "nominal",
+        "frp": 11.06,
+        "daynight": "D",
+        "bright_ti4": 339.8,
+        "bright_ti5": 294.33,
+        "province": "Madhesh",
+        "district": "Saptari",
+        "local_name": "Koshi Tappu Wildlife Reserve",
+        "local_type": "Wildlife Reserve",
+        "inserted_utc": "2026-12-21T18:52:32+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.0001,
+          26.66509
+        ]
+      },
+      "properties": {
+        "detection_id": "ae72099aa632ad6c34c392da5196f439fb87194a",
+        "event_id": "NFW-20261221-001",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-21T07:37:00+00:00",
+        "observed_npt": "2026-12-21T13:22:00+05:45",
+        "confidence": "nominal",
+        "frp": 11.06,
+        "daynight": "D",
+        "bright_ti4": 340.23,
+        "bright_ti5": 295.04,
+        "province": "Madhesh",
+        "district": "Saptari",
+        "local_name": "Koshi Tappu Wildlife Reserve",
+        "local_type": "Wildlife Reserve",
+        "inserted_utc": "2026-12-21T18:52:32+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.99747,
+          26.66672
+        ]
+      },
+      "properties": {
+        "detection_id": "f45bd4c24def5bb85ff01ea4aeb8721ed3e164cb",
+        "event_id": "NFW-20261221-001",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-21T07:37:00+00:00",
+        "observed_npt": "2026-12-21T13:22:00+05:45",
+        "confidence": "nominal",
+        "frp": 18.36,
+        "daynight": "D",
+        "bright_ti4": 350.37,
+        "bright_ti5": 297.58,
+        "province": "Madhesh",
+        "district": "Saptari",
+        "local_name": "Koshi Tappu Wildlife Reserve",
+        "local_type": "Wildlife Reserve",
+        "inserted_utc": "2026-12-21T18:52:32+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.99952,
+          26.66882
+        ]
+      },
+      "properties": {
+        "detection_id": "08dbb77cf9f22752255480083cc4d594115d1e2e",
+        "event_id": "NFW-20261221-001",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-21T07:37:00+00:00",
+        "observed_npt": "2026-12-21T13:22:00+05:45",
+        "confidence": "nominal",
+        "frp": 5.82,
+        "daynight": "D",
+        "bright_ti4": 337.14,
+        "bright_ti5": 294.09,
+        "province": "Madhesh",
+        "district": "Saptari",
+        "local_name": "Koshi Tappu Wildlife Reserve",
+        "local_type": "Wildlife Reserve",
+        "inserted_utc": "2026-12-21T18:52:32+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.00188,
+          26.67108
+        ]
+      },
+      "properties": {
+        "detection_id": "488e99e77bd03cb938885dd48b433e494a198889",
+        "event_id": "NFW-20261221-001",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-21T07:37:00+00:00",
+        "observed_npt": "2026-12-21T13:22:00+05:45",
+        "confidence": "nominal",
+        "frp": 7.3,
+        "daynight": "D",
+        "bright_ti4": 335.55,
+        "bright_ti5": 293.19,
+        "province": "Madhesh",
+        "district": "Saptari",
+        "local_name": "Koshi Tappu Wildlife Reserve",
+        "local_type": "Wildlife Reserve",
+        "inserted_utc": "2026-12-21T18:52:32+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.98839,
+          26.67506
+        ]
+      },
+      "properties": {
+        "detection_id": "7faa8cd75a57d630750624dbcb7cda938005e823",
+        "event_id": "NFW-20261221-001",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-21T07:37:00+00:00",
+        "observed_npt": "2026-12-21T13:22:00+05:45",
+        "confidence": "nominal",
+        "frp": 3.91,
+        "daynight": "D",
+        "bright_ti4": 329.64,
+        "bright_ti5": 290.05,
+        "province": "Madhesh",
+        "district": "Saptari",
+        "local_name": "Koshi Tappu Wildlife Reserve",
+        "local_type": "Wildlife Reserve",
+        "inserted_utc": "2026-12-21T18:52:32+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.9978,
+          26.67999
+        ]
+      },
+      "properties": {
+        "detection_id": "b7ccb398a7414520598922ae212ba09775e0e78a",
+        "event_id": "NFW-20261221-001",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-21T07:37:00+00:00",
+        "observed_npt": "2026-12-21T13:22:00+05:45",
+        "confidence": "nominal",
+        "frp": 5.08,
+        "daynight": "D",
+        "bright_ti4": 333.26,
+        "bright_ti5": 293.88,
+        "province": "Madhesh",
+        "district": "Saptari",
+        "local_name": "Koshi Tappu Wildlife Reserve",
+        "local_type": "Wildlife Reserve",
+        "inserted_utc": "2026-12-21T18:52:32+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.55389,
+          26.93612
+        ]
+      },
+      "properties": {
+        "detection_id": "be6f2bc3b4be027d60077fa95ef717cc419d7710",
+        "event_id": "NFW-20261221-002",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-21T07:35:00+00:00",
+        "observed_npt": "2026-12-21T13:20:00+05:45",
+        "confidence": "nominal",
+        "frp": 6.12,
+        "daynight": "D",
+        "bright_ti4": 334.68,
+        "bright_ti5": 293.47,
+        "province": "Koshi",
+        "district": "Panchthar",
+        "local_name": "Miklajung",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-21T18:52:32+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.83507,
+          26.96729
+        ]
+      },
+      "properties": {
+        "detection_id": "6344b5be7431f25b47f66cae1ab6eb2859fbd886",
+        "event_id": "NFW-20261221-003",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-21T07:35:00+00:00",
+        "observed_npt": "2026-12-21T13:20:00+05:45",
+        "confidence": "nominal",
+        "frp": 2.39,
+        "daynight": "D",
+        "bright_ti4": 325.61,
+        "bright_ti5": 291.98,
+        "province": "Madhesh",
+        "district": "Mahottari",
+        "local_name": "Gaushala",
+        "local_type": "Nagarpalika",
+        "inserted_utc": "2026-12-21T18:52:32+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.0182,
+          27.76367
+        ]
+      },
+      "properties": {
+        "detection_id": "da0da46b7cc905590c68857b5f55eb04108fa540",
+        "event_id": "NFW-20261221-004",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-21T07:35:00+00:00",
+        "observed_npt": "2026-12-21T13:20:00+05:45",
+        "confidence": "nominal",
+        "frp": 5.19,
+        "daynight": "D",
+        "bright_ti4": 337.97,
+        "bright_ti5": 290.67,
+        "province": "Gandaki",
+        "district": "Nawalparasi_E",
+        "local_name": "Hupsekot",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-21T18:52:32+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.02628,
+          27.76482
+        ]
+      },
+      "properties": {
+        "detection_id": "688591c56b20ab79d867cd57e2f0fff836fe9174",
+        "event_id": "NFW-20261221-004",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-21T07:35:00+00:00",
+        "observed_npt": "2026-12-21T13:20:00+05:45",
+        "confidence": "nominal",
+        "frp": 4.43,
+        "daynight": "D",
+        "bright_ti4": 340.33,
+        "bright_ti5": 290.72,
+        "province": "Gandaki",
+        "district": "Nawalparasi_E",
+        "local_name": "Hupsekot",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-21T18:52:32+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.34013,
+          28.99764
+        ]
+      },
+      "properties": {
+        "detection_id": "65866969b51ef3b27053145fa710cd59a97f1c54",
+        "event_id": "NFW-20261221-005",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-21T07:35:00+00:00",
+        "observed_npt": "2026-12-21T13:20:00+05:45",
+        "confidence": "nominal",
+        "frp": 2.98,
+        "daynight": "D",
+        "bright_ti4": 327.63,
+        "bright_ti5": 298.84,
+        "province": "Karnali",
+        "district": "Jajarkot",
+        "local_name": "Barekot",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-21T18:52:32+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.15279,
+          29.75253
+        ]
+      },
+      "properties": {
+        "detection_id": "96c2889aa81d0b22bfa85d7cac8cee657f00798b",
+        "event_id": "NFW-20261221-006",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-21T07:35:00+00:00",
+        "observed_npt": "2026-12-21T13:20:00+05:45",
+        "confidence": "nominal",
+        "frp": 13.98,
+        "daynight": "D",
+        "bright_ti4": 337.01,
+        "bright_ti5": 300.35,
+        "province": "Karnali",
+        "district": "Humla",
+        "local_name": "Chankheli",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-21T18:52:32+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.15668,
+          29.75312
+        ]
+      },
+      "properties": {
+        "detection_id": "3e9212441dbf4c08b89a3224ae40f84065fcd40d",
+        "event_id": "NFW-20261221-006",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-21T07:35:00+00:00",
+        "observed_npt": "2026-12-21T13:20:00+05:45",
+        "confidence": "nominal",
+        "frp": 7.86,
+        "daynight": "D",
+        "bright_ti4": 331.38,
+        "bright_ti5": 298.03,
+        "province": "Karnali",
+        "district": "Humla",
+        "local_name": "Chankheli",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-21T18:52:32+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.98568,
+          26.67182
+        ]
+      },
+      "properties": {
+        "detection_id": "590ea1fff9842d360f1f1097efc01f37634aedda",
+        "event_id": "NFW-20261221-001",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-21T06:52:00+00:00",
+        "observed_npt": "2026-12-21T12:37:00+05:45",
+        "confidence": "nominal",
+        "frp": 8.67,
+        "daynight": "D",
+        "bright_ti4": 345.72,
+        "bright_ti5": 290.3,
+        "province": "Madhesh",
+        "district": "Saptari",
+        "local_name": "Koshi Tappu Wildlife Reserve",
+        "local_type": "Wildlife Reserve",
+        "inserted_utc": "2026-12-21T18:52:32+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.98669,
+          26.67217
+        ]
+      },
+      "properties": {
+        "detection_id": "becf28cf50349cc0bc15227173a21c942c26fd91",
+        "event_id": "NFW-20261221-001",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-21T06:52:00+00:00",
+        "observed_npt": "2026-12-21T12:37:00+05:45",
+        "confidence": "nominal",
+        "frp": 9.38,
+        "daynight": "D",
+        "bright_ti4": 342.66,
+        "bright_ti5": 289.72,
+        "province": "Madhesh",
+        "district": "Saptari",
+        "local_name": "Koshi Tappu Wildlife Reserve",
+        "local_type": "Wildlife Reserve",
+        "inserted_utc": "2026-12-21T18:52:32+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.99596,
+          26.6791
+        ]
+      },
+      "properties": {
+        "detection_id": "57ec46b0117ecb922ca8115e954ca694fb18e8b2",
+        "event_id": "NFW-20261221-001",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-21T06:52:00+00:00",
+        "observed_npt": "2026-12-21T12:37:00+05:45",
+        "confidence": "nominal",
+        "frp": 5.15,
+        "daynight": "D",
+        "bright_ti4": 328.26,
+        "bright_ti5": 290.19,
+        "province": "Madhesh",
+        "district": "Saptari",
+        "local_name": "Koshi Tappu Wildlife Reserve",
+        "local_type": "Wildlife Reserve",
+        "inserted_utc": "2026-12-21T18:52:32+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.99699,
+          26.67937
+        ]
+      },
+      "properties": {
+        "detection_id": "0c1e3d7633e99f4a22278af3cec231e9965a56f9",
+        "event_id": "NFW-20261221-001",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-21T06:52:00+00:00",
+        "observed_npt": "2026-12-21T12:37:00+05:45",
+        "confidence": "nominal",
+        "frp": 3.93,
+        "daynight": "D",
+        "bright_ti4": 329.82,
+        "bright_ti5": 289.56,
+        "province": "Madhesh",
+        "district": "Saptari",
+        "local_name": "Koshi Tappu Wildlife Reserve",
+        "local_type": "Wildlife Reserve",
+        "inserted_utc": "2026-12-21T18:52:32+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           85.17032,
           27.5052
         ]
