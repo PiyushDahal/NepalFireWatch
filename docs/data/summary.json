@@ -1,12 +1,12 @@
 {
-  "generated_utc": "2026-12-23T16:30:20+00:00",
-  "event_count": 903,
-  "open_event_count": 8,
+  "generated_utc": "2026-12-23T21:31:43+00:00",
+  "event_count": 904,
+  "open_event_count": 9,
   "lifecycle_counts": {
-    "ACTIVE": 1,
-    "QUIET": 7,
+    "NEW": 1,
+    "QUIET": 8,
     "CLOSED": 895
   },
-  "detection_count": 1337,
-  "latest_event_utc": "2026-12-23T08:39:00+00:00"
+  "detection_count": 1338,
+  "latest_event_utc": "2026-12-23T19:23:00+00:00"
 }
