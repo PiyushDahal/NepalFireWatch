@@ -6,6 +6,93 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          88.09295,
+          26.5931
+        ]
+      },
+      "properties": {
+        "detection_id": "2bd61a0d2c03eab9c17a4fadcc45cb82917ade9f",
+        "event_id": "NFW-20261223-001",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-23T06:58:00+00:00",
+        "observed_npt": "2026-12-23T12:43:00+05:45",
+        "confidence": "nominal",
+        "frp": 5.53,
+        "daynight": "D",
+        "bright_ti4": 331.0,
+        "bright_ti5": 301.41,
+        "province": "Koshi",
+        "district": "Jhapa",
+        "local_name": "Bhadrapur",
+        "local_type": "Nagarpalika",
+        "inserted_utc": "2026-12-23T08:42:18+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.12054,
+          26.8073
+        ]
+      },
+      "properties": {
+        "detection_id": "d8cb47846e0d2d44e082a972b6b9e3f174eacb5c",
+        "event_id": "NFW-20261223-002",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-23T06:58:00+00:00",
+        "observed_npt": "2026-12-23T12:43:00+05:45",
+        "confidence": "nominal",
+        "frp": 5.04,
+        "daynight": "D",
+        "bright_ti4": 332.14,
+        "bright_ti5": 293.75,
+        "province": "Koshi",
+        "district": "Udayapur",
+        "local_name": "Belaka",
+        "local_type": "Nagarpalika",
+        "inserted_utc": "2026-12-23T08:42:18+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.18211,
+          28.79512
+        ]
+      },
+      "properties": {
+        "detection_id": "a3279e6c78b342ead6ea9f33e445efb04f916fe8",
+        "event_id": "NFW-20261223-003",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-23T06:58:00+00:00",
+        "observed_npt": "2026-12-23T12:43:00+05:45",
+        "confidence": "nominal",
+        "frp": 6.12,
+        "daynight": "D",
+        "bright_ti4": 338.54,
+        "bright_ti5": 293.97,
+        "province": "Sudur Pashchim",
+        "district": "Kanchanpur",
+        "local_name": "Shuklaphanta National Park",
+        "local_type": "National Park",
+        "inserted_utc": "2026-12-23T08:42:18+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           80.20217,
           28.78269
         ]
