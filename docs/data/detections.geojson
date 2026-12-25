@@ -6,6 +6,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          87.33576,
+          27.49125
+        ]
+      },
+      "properties": {
+        "detection_id": "84d841263764886ea1709d1736e277148a544f1c",
+        "event_id": "NFW-20261225-001",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-25T06:20:00+00:00",
+        "observed_npt": "2026-12-25T12:05:00+05:45",
+        "confidence": "nominal",
+        "frp": 8.93,
+        "daynight": "D",
+        "bright_ti4": 329.46,
+        "bright_ti5": 289.15,
+        "province": "Koshi",
+        "district": "Sankhuwasabha",
+        "local_name": "Sabhapokhari",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-25T08:55:10+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           81.6931,
           29.20097
         ]
