@@ -6,6 +6,325 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          85.40038,
+          27.46131
+        ]
+      },
+      "properties": {
+        "detection_id": "bb9bbd3438af27116a20e67588dd51ddff17afb2",
+        "event_id": "NFW-20261230-009",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-30T19:49:00+00:00",
+        "observed_npt": "2026-12-31T01:34:00+05:45",
+        "confidence": "nominal",
+        "frp": 1.12,
+        "daynight": "N",
+        "bright_ti4": 298.46,
+        "bright_ti5": 283.8,
+        "province": "Bagmati",
+        "district": "Lalitpur",
+        "local_name": "Mahankal",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-30T22:26:03+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.39613,
+          27.46183
+        ]
+      },
+      "properties": {
+        "detection_id": "390101a7e5eb04bf8000e11ae99859841e7b6f92",
+        "event_id": "NFW-20261230-009",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-30T19:49:00+00:00",
+        "observed_npt": "2026-12-31T01:34:00+05:45",
+        "confidence": "nominal",
+        "frp": 1.12,
+        "daynight": "N",
+        "bright_ti4": 306.1,
+        "bright_ti5": 283.83,
+        "province": "Bagmati",
+        "district": "Lalitpur",
+        "local_name": "Mahankal",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-30T22:26:03+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.19886,
+          27.46968
+        ]
+      },
+      "properties": {
+        "detection_id": "631bb4e5b1930375f346820adf115bdf4f26084a",
+        "event_id": "NFW-20261230-010",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-30T19:49:00+00:00",
+        "observed_npt": "2026-12-31T01:34:00+05:45",
+        "confidence": "nominal",
+        "frp": 1.32,
+        "daynight": "N",
+        "bright_ti4": 304.3,
+        "bright_ti5": 281.64,
+        "province": "Bagmati",
+        "district": "Makawanpur",
+        "local_name": "Bakaiya",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-30T22:26:03+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.14182,
+          27.50423
+        ]
+      },
+      "properties": {
+        "detection_id": "994ea7056aee25024f9ef461c3bb568dc5b112fd",
+        "event_id": "NFW-20261230-011",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-30T19:49:00+00:00",
+        "observed_npt": "2026-12-31T01:34:00+05:45",
+        "confidence": "nominal",
+        "frp": 0.95,
+        "daynight": "N",
+        "bright_ti4": 301.16,
+        "bright_ti5": 281.45,
+        "province": "Bagmati",
+        "district": "Makawanpur",
+        "local_name": "Makawanpurgadhi",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-30T22:26:03+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.16096,
+          27.50592
+        ]
+      },
+      "properties": {
+        "detection_id": "7366a5f7eda3c6ae2a561070c2b358907eef0bbd",
+        "event_id": "NFW-20261230-011",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-30T19:49:00+00:00",
+        "observed_npt": "2026-12-31T01:34:00+05:45",
+        "confidence": "nominal",
+        "frp": 6.71,
+        "daynight": "N",
+        "bright_ti4": 334.76,
+        "bright_ti5": 282.56,
+        "province": "Bagmati",
+        "district": "Makawanpur",
+        "local_name": "Makawanpurgadhi",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-30T22:26:03+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.14344,
+          27.50801
+        ]
+      },
+      "properties": {
+        "detection_id": "ac1199455c9b151c74554c1ab0b494c540e541df",
+        "event_id": "NFW-20261230-011",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-30T19:49:00+00:00",
+        "observed_npt": "2026-12-31T01:34:00+05:45",
+        "confidence": "nominal",
+        "frp": 0.95,
+        "daynight": "N",
+        "bright_ti4": 300.49,
+        "bright_ti5": 281.48,
+        "province": "Bagmati",
+        "district": "Makawanpur",
+        "local_name": "Makawanpurgadhi",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-30T22:26:03+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.08105,
+          27.55536
+        ]
+      },
+      "properties": {
+        "detection_id": "00142baeb2837740d39d38aaede1f7f561f24392",
+        "event_id": "NFW-20261230-012",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-30T19:49:00+00:00",
+        "observed_npt": "2026-12-31T01:34:00+05:45",
+        "confidence": "nominal",
+        "frp": 1.72,
+        "daynight": "N",
+        "bright_ti4": 309.36,
+        "bright_ti5": 283.28,
+        "province": "Bagmati",
+        "district": "Makawanpur",
+        "local_name": "Bhimphedi",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-30T22:26:03+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.04482,
+          27.55976
+        ]
+      },
+      "properties": {
+        "detection_id": "4598d870cedce8743a18796c5d683068403a54f0",
+        "event_id": "NFW-20261230-013",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-30T19:49:00+00:00",
+        "observed_npt": "2026-12-31T01:34:00+05:45",
+        "confidence": "nominal",
+        "frp": 1.38,
+        "daynight": "N",
+        "bright_ti4": 298.57,
+        "bright_ti5": 285.15,
+        "province": "Bagmati",
+        "district": "Makawanpur",
+        "local_name": "Bhimphedi",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-30T22:26:03+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.69212,
+          27.7095
+        ]
+      },
+      "properties": {
+        "detection_id": "24574dd50b06fa380f5aac67736ac93a3ad2d266",
+        "event_id": "NFW-20261230-014",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-30T19:49:00+00:00",
+        "observed_npt": "2026-12-31T01:34:00+05:45",
+        "confidence": "nominal",
+        "frp": 0.56,
+        "daynight": "N",
+        "bright_ti4": 296.61,
+        "bright_ti5": 285.07,
+        "province": "Bagmati",
+        "district": "Chitawan",
+        "local_name": "Rapti",
+        "local_type": "Nagarpalika",
+        "inserted_utc": "2026-12-30T22:26:03+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.54436,
+          27.80197
+        ]
+      },
+      "properties": {
+        "detection_id": "99a0748a343ea44a00a394328b0aeab164edda4a",
+        "event_id": "NFW-20261230-015",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-30T19:49:00+00:00",
+        "observed_npt": "2026-12-31T01:34:00+05:45",
+        "confidence": "nominal",
+        "frp": 1.26,
+        "daynight": "N",
+        "bright_ti4": 302.39,
+        "bright_ti5": 281.86,
+        "province": "Bagmati",
+        "district": "Sindhupalchok",
+        "local_name": "Melamchi",
+        "local_type": "Nagarpalika",
+        "inserted_utc": "2026-12-30T22:26:03+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.42058,
+          28.34811
+        ]
+      },
+      "properties": {
+        "detection_id": "f42dae893a443e63698116d042617a1d71bf81f3",
+        "event_id": "NFW-20261230-016",
+        "source": "VIIRS_NOAA20_NRT",
+        "satellite": "N20",
+        "instrument": "VIIRS",
+        "observed_utc": "2026-12-30T19:49:00+00:00",
+        "observed_npt": "2026-12-31T01:34:00+05:45",
+        "confidence": "nominal",
+        "frp": 1.24,
+        "daynight": "N",
+        "bright_ti4": 310.42,
+        "bright_ti5": 279.84,
+        "province": "Gandaki",
+        "district": "Lamjung",
+        "local_name": "Marsyangdi",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2026-12-30T22:26:03+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           87.50208,
           26.50333
         ]
