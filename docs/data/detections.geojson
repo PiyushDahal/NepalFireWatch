@@ -6,6 +6,180 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          82.67231,
+          28.71844
+        ]
+      },
+      "properties": {
+        "detection_id": "da8743462cbcb0b46fd059f4991ca2c0ea674d7f",
+        "event_id": "NFW-20270102-005",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2027-01-02T07:11:00+00:00",
+        "observed_npt": "2027-01-02T12:56:00+05:45",
+        "confidence": "nominal",
+        "frp": 3.52,
+        "daynight": "D",
+        "bright_ti4": 325.81,
+        "bright_ti5": 294.71,
+        "province": "Lumbini",
+        "district": "Rukum_E",
+        "local_name": "Sisne",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2027-01-02T10:11:53+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.91439,
+          29.05466
+        ]
+      },
+      "properties": {
+        "detection_id": "cbabc3bd007230d217161fd7188365f6e636a9b8",
+        "event_id": "NFW-20270102-006",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2027-01-02T07:11:00+00:00",
+        "observed_npt": "2027-01-02T12:56:00+05:45",
+        "confidence": "nominal",
+        "frp": 5.95,
+        "daynight": "D",
+        "bright_ti4": 325.26,
+        "bright_ti5": 293.11,
+        "province": "Karnali",
+        "district": "Dolpa",
+        "local_name": "Shey Phoksundo",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2027-01-02T10:11:53+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.95802,
+          26.52042
+        ]
+      },
+      "properties": {
+        "detection_id": "826dbe7d0dbf876d95bede852e4085d3de2e4268",
+        "event_id": "NFW-20270102-001",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2027-01-02T07:09:00+00:00",
+        "observed_npt": "2027-01-02T12:54:00+05:45",
+        "confidence": "nominal",
+        "frp": 2.78,
+        "daynight": "D",
+        "bright_ti4": 328.99,
+        "bright_ti5": 296.58,
+        "province": "Koshi",
+        "district": "Jhapa",
+        "local_name": "Haldibari",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2027-01-02T10:11:53+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.66977,
+          27.41944
+        ]
+      },
+      "properties": {
+        "detection_id": "1410b259978825df9ea6e419e3ebdc2d69ef86d1",
+        "event_id": "NFW-20270102-002",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2027-01-02T07:09:00+00:00",
+        "observed_npt": "2027-01-02T12:54:00+05:45",
+        "confidence": "nominal",
+        "frp": 20.28,
+        "daynight": "D",
+        "bright_ti4": 343.35,
+        "bright_ti5": 301.83,
+        "province": "Koshi",
+        "district": "Taplejung",
+        "local_name": "Mikwakhola",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2027-01-02T10:11:53+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.4817,
+          27.59665
+        ]
+      },
+      "properties": {
+        "detection_id": "690e9c71beabfde15624a5fcbdfece7694dd9495",
+        "event_id": "NFW-20270102-003",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2027-01-02T07:09:00+00:00",
+        "observed_npt": "2027-01-02T12:54:00+05:45",
+        "confidence": "nominal",
+        "frp": 11.14,
+        "daynight": "D",
+        "bright_ti4": 343.93,
+        "bright_ti5": 290.34,
+        "province": "Koshi",
+        "district": "Solukhumbu",
+        "local_name": "Likhupike",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2027-01-02T10:11:53+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.8989,
+          28.33567
+        ]
+      },
+      "properties": {
+        "detection_id": "6516050860508443295d0ac68134521e3d3bc836",
+        "event_id": "NFW-20270102-004",
+        "source": "VIIRS_NOAA21_NRT",
+        "satellite": "N21",
+        "instrument": "VIIRS",
+        "observed_utc": "2027-01-02T07:09:00+00:00",
+        "observed_npt": "2027-01-02T12:54:00+05:45",
+        "confidence": "nominal",
+        "frp": 8.99,
+        "daynight": "D",
+        "bright_ti4": 333.16,
+        "bright_ti5": 292.36,
+        "province": "Gandaki",
+        "district": "Gorkha",
+        "local_name": "Dharche",
+        "local_type": "Gaunpalika",
+        "inserted_utc": "2027-01-02T10:11:53+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           85.18823,
           27.47307
         ]
